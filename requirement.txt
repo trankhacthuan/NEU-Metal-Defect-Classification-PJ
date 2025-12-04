@@ -1,0 +1,15 @@
+streamlit
+fastapi
+uvicorn
+python-multipart
+
+torch
+torchvision
+
+pillow
+numpy
+pandas
+
+matplotlib
+seaborn
+
